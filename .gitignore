@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+
+# Claves (nunca al repositorio)
+.env
+
+# Datos pesados: se descargan solos con la celda 1 del notebook
+datos/*.parquet
+datos/*.csv
+
+# Basura de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
