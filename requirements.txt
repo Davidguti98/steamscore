@@ -1,5 +1,6 @@
 pandas
 pyarrow
+numpy
 scikit-learn
 matplotlib
 joblib

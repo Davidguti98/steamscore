@@ -4,9 +4,12 @@
 # Claves (nunca al repositorio)
 .env
 
-# Datos pesados: se descargan solos con la celda 1 del notebook
+# Datos pesados: se descargan solos con la primera celda del notebook
 datos/*.parquet
 datos/*.csv
+
+# Portadas del Hito 3 (tienen copyright: solo para el análisis en clase)
+datos/portadas/
 
 # Basura de Python y Jupyter
 __pycache__/
