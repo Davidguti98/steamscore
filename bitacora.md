@@ -16,6 +16,7 @@ Una página por hito como máximo. Escrita mientras trabajaba.
 | 9 dic | Me quedo con el **SVR** | Mejor MAE de la comparación (3,60 \$) |
 | 14 dic | `C = 10`, `gamma = 0,01` con GridSearchCV (3 particiones) | Menor MAE en validación (≈ 3,74 \$); con `gamma` mayor memoriza |
 | 16 dic | K-Means por géneros con k = 6 | La bajada de inercia cae de 7,3 % a 1,8 % al pasar de 6 a 7 |
+| 16 dic | Añado un anexo (`prueba.ipynb`) que carga el modelo y lo prueba con 5 juegos reales, uno de ellos de 2026 (Mewgenics) | Comprobar que funciona fuera del notebook y con un juego que no ha visto nunca. Acierta en lo barato (Vampire Survivors, falla 0,20 \$) y se queda corto en lo caro, igual que en la sección 7 |
 
 ### Qué probé y qué salió
 - Modelos tontos: decir siempre la media (6,22 \$) → MAE 4,60 \$; siempre la mediana → 4,22 \$. Regresión lineal → 3,95 \$ (R² 0,20).
@@ -43,6 +44,7 @@ He usado la IA (Claude) durante todo el hito, como se pedía. Lo que he hecho yo
 | Explicarme MAE/RMSE/R², validación cruzada, `gamma` y el método del codo | Claude | Por qué uso MAE y por qué elijo los hiperparámetros sin tocar el test |
 | — | Revisión propia | Detecté que `tags` estaba vacía, que los juegos de 999 \$ eran software y que había software mezclado con los juegos |
 | — | Decisiones propias | Precio como objetivo tras la corrección; filtros y tope de 70 \$; SVR; `C` y `gamma` mirando la curva; k = 6 mirando el codo; nombres de los grupos |
+| Anexo de pruebas: montar `prueba.ipynb` y buscar los datos de Steam de los juegos | Claude | Lo ejecuté, comprobé que acierta en lo barato y falla en lo caro, y redacté las conclusiones |
 
 ## Hito 2 · RA4
 *(se rellena en enero)*
